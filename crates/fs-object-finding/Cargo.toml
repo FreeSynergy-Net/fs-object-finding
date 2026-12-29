@@ -1,0 +1,16 @@
+[package]
+name = "fs-object-finding"
+description = "FreeSynergy: the finding of a check (a lint rule over code) as value kinds of the object contract: a place in a file, a level, a rule name"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["lint", "finding", "diagnostic", "check"]
+categories = ["development-tools"]
+
+[dependencies]
+# The object contract: the kinds implement `Kind`, the contract makes the object.
+fs-core-objects = { version = "0.11.0", registry = "freesynergy" }
